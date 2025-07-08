@@ -17,7 +17,7 @@ export default function SocialIcon({ icon, href, label, className = "", onClick 
     <Link
       href={href}
       aria-label={label}
-      className={`w-10 h-10 flex items-center justify-center rounded-full bg-gradient-to-r from-navy-blue-600/20 to-light-blue-500/20 hover:from-navy-blue-500 hover:to-light-blue-400 transition-all duration-300 border border-navy-blue-500/30 ${className}`}
+      className={`w-10 h-10 flex items-center justify-center rounded-full bg-gradient-to-r from-electric-blue-600/20 to-cyber-purple-500/20 hover:from-electric-blue-500 hover:to-cyber-purple-400 transition-all duration-300 border border-electric-blue-500/30 ${className}`}
       onClick={onClick}
     >
       <span className="text-white">{icon}</span>
