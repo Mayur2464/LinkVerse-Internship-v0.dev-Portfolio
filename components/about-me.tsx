@@ -13,9 +13,7 @@ export default function AboutMe() {
       className="max-w-6xl mx-auto"
     >
       <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">
-        <span className="bg-clip-text text-transparent bg-gradient-to-r from-electric-blue-400 to-cyber-purple-400">
-          About Me
-        </span>
+        <span className="bg-clip-text text-transparent bg-gradient-to-r from-royal-blue-400 to-gold-400">About Me</span>
         <span className="ml-2 text-white">👨‍💻</span>
       </h2>
 
@@ -29,7 +27,7 @@ export default function AboutMe() {
           className="flex justify-center lg:justify-start"
         >
           <div className="relative">
-            <div className="w-80 h-80 rounded-full overflow-hidden border-4 border-gradient-to-r from-electric-blue-500 to-cyber-purple-400 shadow-2xl">
+            <div className="w-80 h-80 rounded-full overflow-hidden border-4 border-gradient-to-r from-royal-blue-500 to-gold-400 shadow-2xl">
               <Image
                 src="/images/profile.jpeg"
                 alt="Kanzariya Mayur"
@@ -39,7 +37,7 @@ export default function AboutMe() {
                 priority
               />
             </div>
-            <div className="absolute -top-4 -right-4 w-20 h-20 bg-gradient-to-r from-electric-blue-500 to-cyber-purple-500 rounded-full flex items-center justify-center text-2xl animate-pulse">
+            <div className="absolute -top-4 -right-4 w-20 h-20 bg-gradient-to-r from-gold-500 to-amber-500 rounded-full flex items-center justify-center text-2xl animate-pulse">
               🛡️
             </div>
           </div>
@@ -53,20 +51,20 @@ export default function AboutMe() {
           viewport={{ once: true }}
           className="space-y-6"
         >
-          <div className="bg-gradient-to-br from-slate-800/60 to-blue-900/60 p-6 rounded-lg border border-electric-blue-700 backdrop-blur-sm">
+          <div className="bg-gradient-to-br from-slate-custom-800/80 to-slate-custom-700/60 p-6 rounded-lg border border-royal-blue-600/50 backdrop-blur-sm">
             <h3 className="text-2xl font-bold mb-4 text-white">Cybersecurity Expert & Developer</h3>
-            <p className="text-slate-300 leading-relaxed mb-4">
+            <p className="text-slate-custom-300 leading-relaxed mb-4">
               I'm a passionate cybersecurity professional with expertise in penetration testing, network security, and
               full-stack development. My journey in cybersecurity began with a fascination for understanding how systems
               work and how to protect them from threats.
             </p>
-            <p className="text-slate-300 leading-relaxed mb-4">
+            <p className="text-slate-custom-300 leading-relaxed mb-4">
               With advanced proficiency in Kali Linux and penetration testing tools like Metasploit, Nmap, and Burp
               Suite, I specialize in identifying vulnerabilities and implementing robust security measures. I also have
               strong experience in machine learning and AI, applying these technologies to create innovative security
               solutions.
             </p>
-            <p className="text-slate-300 leading-relaxed">
+            <p className="text-slate-custom-300 leading-relaxed">
               As a full-stack developer, I build secure web applications with a security-first approach, ensuring that
               every line of code contributes to a safer digital environment. I'm always eager to learn new technologies
               and share my knowledge with the community.
@@ -74,9 +72,9 @@ export default function AboutMe() {
           </div>
 
           {/* Career Status */}
-          <div className="bg-gradient-to-br from-slate-800/40 to-blue-900/40 p-4 rounded-lg border border-electric-blue-700 backdrop-blur-sm">
-            <h4 className="text-lg font-semibold mb-2 text-neon-green-400">Current Status</h4>
-            <p className="text-slate-300">
+          <div className="bg-gradient-to-br from-slate-custom-800/60 to-slate-custom-700/40 p-4 rounded-lg border border-gold-600/50 backdrop-blur-sm">
+            <h4 className="text-lg font-semibold mb-2 text-emerald-custom-400">Current Status</h4>
+            <p className="text-slate-custom-300">
               🎓 Recent Graduate | 🔍 Seeking Cybersecurity Opportunities | 💡 Building Innovative Security Solutions
             </p>
           </div>
@@ -92,7 +90,7 @@ export default function AboutMe() {
         className="mt-16"
       >
         <h3 className="text-2xl font-bold mb-8 text-center">
-          <span className="bg-clip-text text-transparent bg-gradient-to-r from-cyber-purple-400 to-neon-green-400">
+          <span className="bg-clip-text text-transparent bg-gradient-to-r from-gold-400 to-emerald-custom-400">
             Code Arsenal
           </span>
           <span className="ml-2 text-white">⚔️</span>
@@ -100,40 +98,55 @@ export default function AboutMe() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* Security Tools */}
-          <div className="bg-gradient-to-br from-slate-800/60 to-blue-900/60 p-6 rounded-lg border border-electric-blue-700 backdrop-blur-sm">
-            <h4 className="text-lg font-semibold mb-4 text-electric-blue-400 flex items-center">🛡️ Security Tools</h4>
+          <motion.div
+            whileHover={{ scale: 1.05, y: -5 }}
+            whileTap={{ scale: 0.95 }}
+            transition={{ type: "spring", stiffness: 300, damping: 20 }}
+            className="bg-gradient-to-br from-slate-custom-800/80 to-slate-custom-700/60 p-6 rounded-lg border border-royal-blue-600/50 backdrop-blur-sm cursor-pointer hover:border-gold-400/70 transition-all duration-300"
+          >
+            <h4 className="text-lg font-semibold mb-4 text-royal-blue-400 flex items-center">🛡️ Security Tools</h4>
             <div className="space-y-2">
-              <span className="block text-slate-300">Kali Linux</span>
-              <span className="block text-slate-300">Metasploit</span>
-              <span className="block text-slate-300">Nmap</span>
-              <span className="block text-slate-300">Burp Suite</span>
-              <span className="block text-slate-300">Wireshark</span>
+              <span className="block text-slate-custom-300">Kali Linux</span>
+              <span className="block text-slate-custom-300">Metasploit</span>
+              <span className="block text-slate-custom-300">Nmap</span>
+              <span className="block text-slate-custom-300">Burp Suite</span>
+              <span className="block text-slate-custom-300">Wireshark</span>
             </div>
-          </div>
+          </motion.div>
 
           {/* Programming Languages */}
-          <div className="bg-gradient-to-br from-slate-800/60 to-indigo-900/60 p-6 rounded-lg border border-cyber-purple-700 backdrop-blur-sm">
-            <h4 className="text-lg font-semibold mb-4 text-cyber-purple-400 flex items-center">💻 Programming</h4>
+          <motion.div
+            whileHover={{ scale: 1.05, y: -5 }}
+            whileTap={{ scale: 0.95 }}
+            transition={{ type: "spring", stiffness: 300, damping: 20 }}
+            className="bg-gradient-to-br from-slate-custom-800/80 to-slate-custom-700/60 p-6 rounded-lg border border-gold-600/50 backdrop-blur-sm cursor-pointer hover:border-royal-blue-400/70 transition-all duration-300"
+          >
+            <h4 className="text-lg font-semibold mb-4 text-gold-400 flex items-center">💻 Programming</h4>
             <div className="space-y-2">
-              <span className="block text-slate-300">Python</span>
-              <span className="block text-slate-300">JavaScript</span>
-              <span className="block text-slate-300">TypeScript</span>
-              <span className="block text-slate-300">Java</span>
-              <span className="block text-slate-300">C++</span>
+              <span className="block text-slate-custom-300">Python</span>
+              <span className="block text-slate-custom-300">JavaScript</span>
+              <span className="block text-slate-custom-300">TypeScript</span>
+              <span className="block text-slate-custom-300">Java</span>
+              <span className="block text-slate-custom-300">C++</span>
             </div>
-          </div>
+          </motion.div>
 
           {/* Frameworks & Technologies */}
-          <div className="bg-gradient-to-br from-slate-800/60 to-green-900/60 p-6 rounded-lg border border-neon-green-700 backdrop-blur-sm">
-            <h4 className="text-lg font-semibold mb-4 text-neon-green-400 flex items-center">🚀 Frameworks</h4>
+          <motion.div
+            whileHover={{ scale: 1.05, y: -5 }}
+            whileTap={{ scale: 0.95 }}
+            transition={{ type: "spring", stiffness: 300, damping: 20 }}
+            className="bg-gradient-to-br from-slate-custom-800/80 to-slate-custom-700/60 p-6 rounded-lg border border-emerald-custom-600/50 backdrop-blur-sm cursor-pointer hover:border-gold-400/70 transition-all duration-300"
+          >
+            <h4 className="text-lg font-semibold mb-4 text-emerald-custom-400 flex items-center">🚀 Frameworks</h4>
             <div className="space-y-2">
-              <span className="block text-slate-300">React</span>
-              <span className="block text-slate-300">Next.js</span>
-              <span className="block text-slate-300">Node.js</span>
-              <span className="block text-slate-300">TensorFlow</span>
-              <span className="block text-slate-300">OpenCV</span>
+              <span className="block text-slate-custom-300">React</span>
+              <span className="block text-slate-custom-300">Next.js</span>
+              <span className="block text-slate-custom-300">Node.js</span>
+              <span className="block text-slate-custom-300">TensorFlow</span>
+              <span className="block text-slate-custom-300">OpenCV</span>
             </div>
-          </div>
+          </motion.div>
         </div>
       </motion.div>
     </motion.div>
